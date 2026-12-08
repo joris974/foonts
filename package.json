@@ -37,7 +37,7 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^6.3.1",
     "gh-pages": "^6.3.0",
-    "knip": "^6.49.0",
+    "knip": "^6.51.1",
     "oxlint": "^1.95.0",
     "prettier": "3.10.1",
     "vite": "^8.4.0"
